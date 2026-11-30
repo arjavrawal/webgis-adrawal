@@ -1,4 +1,4 @@
-## Classwork 01: Architecture Teardown
+## Classwork 6 - GeoServer
 ### Arjav Rawal
-Captured a live web map's network traffic in DevTools: one pan, one interaction, and one request URL dissected.
-Drew the app's architecture from the domains in my HAR file, then inferred its client type (thin or thick) and deployment model.
+Published the PostGIS tables and the Phoenix DEM through GeoServer as a styled layer group (shade_finder), then requested it from Leaflet as WMS tiles, a legend and click popups.
+Pulled the cooling centers through WFS (with a WFS-T edit and a shapefile download) and the DEM through WCS (with a GeoTIFF download of the current view).
